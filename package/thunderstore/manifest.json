@@ -1,0 +1,9 @@
+{
+  "name": "ModdedAchievements",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/rkmax/valheim-modded-achievements",
+  "description": "Having mods installed no longer stops Steam achievements. Cheats still do.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}
