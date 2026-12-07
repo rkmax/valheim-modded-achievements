@@ -1,10 +1,10 @@
 # ModdedAchievements
 
-Valheim mod: having mods installed no longer stops your Steam achievements.
+Get your Steam achievements back while playing with mods.
 
-The game turns achievements off when any mod marks the game as modded (`Game.isModded`), which many mods do. This mod ignores only that mark. Dev commands, carrying spawned items, or a world with cheat modifiers still stop achievements, as in the unmodded game.
+The game turns achievements off as soon as a mod says the game is modded, and many mods do. This mod ignores only that. Dev commands, carrying spawned items or a world with cheat modifiers still turn them off, like in the normal game.
 
-It only affects your own game. Each player who wants achievements installs it; nothing goes on the server.
+Each player who wants achievements installs it. Nothing goes on the server.
 
 ## Install
 
@@ -17,7 +17,7 @@ Download `ModdedAchievements-<version>.zip` from [Releases](../../releases), the
 
 Don't run it together with MySix Mods Not Cheating: both change the same check.
 
-If the game's achievement check changes in an update, the mod doesn't patch it and writes an error to the BepInEx log. Mods then stop achievements again until the mod is updated.
+If a game update changes the achievement check, the mod does nothing and writes an error to the BepInEx log. Achievements stay off until the mod is updated.
 
 ## Settings
 
@@ -36,4 +36,4 @@ The build uses the game's assemblies from your Steam install (`ValheimDir`). Add
 
 ## Credits
 
-Based on [MySix Mods Not Cheating](https://thunderstore.io/c/valheim/p/MysixValheimMods/MySix_ModsNotCheating/) by MysixValheimMods: same idea and same patch point (`Achievements.IsCheatedAtAll` stops reading `Game.isModded`). The code was written again for this mod.
+Based on [MySix Mods Not Cheating](https://thunderstore.io/c/valheim/p/MysixValheimMods/MySix_ModsNotCheating/) by MysixValheimMods: same idea, and it changes the same spot in the game. The code was written again for this mod.
