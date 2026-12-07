@@ -34,6 +34,10 @@ bash scripts/package.sh   # makes dist/ModdedAchievements-<version>.zip
 
 The build uses the game's assemblies from your Steam install (`ValheimDir`). Add `-p:Deploy=true` to also copy the DLL into your game's `BepInEx/plugins`.
 
+## More mods
+
+Part of [NO fun mods](https://rkmax.github.io/valheim-no-fun-mods/), the index of my Valheim mods: each one removes something the game makes you suffer.
+
 ## Credits
 
 Based on [MySix Mods Not Cheating](https://thunderstore.io/c/valheim/p/MysixValheimMods/MySix_ModsNotCheating/) by MysixValheimMods: same idea, and it changes the same spot in the game. The code was written again for this mod.
