@@ -32,7 +32,7 @@ dotnet build src/ModdedAchievements -c Release -p:OutputPath=$PWD/out/
 bash scripts/package.sh   # makes dist/ModdedAchievements-<version>.zip
 ```
 
-The build uses the game's assemblies from your Steam install (`ValheimDir`). Add `-p:Deploy=true` to also copy the DLL into your game's `BepInEx/plugins`.
+The build uses the game's assemblies from your Steam install (`ValheimDir`). Add `-p:Deploy=true` to also copy the DLL into your game's `BepInEx/plugins`. Valheim installed somewhere else: add `-p:ValheimDir=<path to Valheim>`. `scripts/package.sh` needs bash (Linux, macOS or WSL).
 
 ## More mods
 
