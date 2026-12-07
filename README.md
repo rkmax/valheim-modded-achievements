@@ -33,3 +33,7 @@ bash scripts/package.sh   # makes dist/ModdedAchievements-<version>.zip
 ```
 
 The build uses the game's assemblies from your Steam install (`ValheimDir`). Add `-p:Deploy=true` to also copy the DLL into your game's `BepInEx/plugins`.
+
+## Credits
+
+Based on [MySix Mods Not Cheating](https://thunderstore.io/c/valheim/p/MysixValheimMods/MySix_ModsNotCheating/) by MysixValheimMods: same idea and same patch point (`Achievements.IsCheatedAtAll` stops reading `Game.isModded`). The code was written again for this mod.
